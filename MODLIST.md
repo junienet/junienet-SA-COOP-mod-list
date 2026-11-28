@@ -6,7 +6,7 @@
 - [AimSensibility](https://www.mixmods.com.br/2020/09/aim-sensibility-v2-0-sensibilidade-de-mira-configuravel/)
 - [Carcols Fix](https://www.mixmods.com.br/2021/11/sa-sade-carcols-fix-corrigir-cores-dos-carros/)
 - [Damage mark](https://libertycity.net/files/gta-san-andreas/206635-damage-indicator-on-screen.html)
-- [Extended Gang Wars](https://www.mixmods.com.br/2017/07/extended-gang-wars/)
+- [Extended Gang Wars](https://www.mixmods.com.br/2017/07/extended-gang-wars/) added
 - [FreeSwimAxis](https://libertycity.net/files/gta-san-andreas/240206-free-swim-axis.html)
 - [GInput](https://www.mixmods.com.br/2021/01/iii-vc-sa-ginput-melhor-suporte-para-controles/)
 - [Glowing Pickups](https://www.mixmods.com.br/2020/09/glowing-pickups-weapon-coronas/)
@@ -17,8 +17,8 @@
 - [Loadscreens 2K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)
 - [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)
 - [MOBILE_BLIPS](https://www.gtainside.com/sanandreas/mods/modifications/101106-remastered-hd-blips)
-- [No dual guns on hitman skill](https://libertycity.net/files/gta-san-andreas/227251-no-dual-guns-on-hitman-skill.html)
-- [OpenLimitAdjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/)
+- [No dual guns on hitman skill](https://libertycity.net/files/gta-san-andreas/227251-no-dual-guns-on-hitman-skill.html) added
+- [OpenLimitAdjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) updated
 - [P2DFX](https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/tag/gtasa)
 - [PedSkills](https://www.mixmods.com.br/2022/08/pedskills/)
 - [PortableGTA](https://www.mixmods.com.br/2021/06/iii-vc-sa-portablegta-change-saves-folder-mudar-pasta-user-files/)
@@ -38,9 +38,9 @@
 - [VehDeform1.3c](https://www.mixmods.com.br/2025/06/sa-vehdeform-amassar-carros/)
 - [VoidWeaponWheel_1.5](https://libertycity.net/files/gta-san-andreas/211490-void-weapon-wheel.html)
 - [Weapon Icons TXD](https://www.mixmods.com.br/2022/02/sa-weapon-icons-txd/)
-- [WeaponRecoilAuto](https://www.mixmods.com.br/2020/12/weaponrecoilauto-v2-6-recuo-de-arma-ao-atirar/)
+- [WeaponRecoilAuto](https://www.mixmods.com.br/2020/12/weaponrecoilauto-v2-6-recuo-de-arma-ao-atirar/) added
 
-## _ESSENTIALS
+## [_ESSENTIALS](https://www.mixmods.com.br/2019/06/sa-essentials-pack/)
 
 - [FramerateVigilante](https://www.mixmods.com.br/2022/08/iii-vc-sa-framerate-vigilante/)
 - [RepairGTA](https://www.mixmods.com.br/2022/10/repair-gta/)
