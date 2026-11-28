@@ -14,7 +14,8 @@ MODS INSTALLED ARE LISTED IN MODLIST.md
 
 ANY UPDATES TO THE MOD FOLDER ARE IN RELEASES
 
-# Current Version: 0.4
+[![Version](https://shields.io)](https://github.com/junienet/junienet-SA-COOP-mod-list/releases)
+
 
 ## INSTALL INSTRUCTIONS
 
