@@ -12,24 +12,16 @@
 
 MODS INSTALLED ARE LISTED IN MODLIST.md
 
-# VERSION 0.4
+ANY UPDATES TO THE MOD FOLDER ARE IN RELEASES
 
-- Added "Extended Gang Wars"
-
-# VERSION 0.3
-
-- Added "No dual guns on hitman skill"
-- Updated OpenLimitAdjuster to 2.0.8 from 1.7.2
-- Removed "No Dual Wield + Hold pistol with two hands" since the mod above replaces it
-
-# VERSION 0.2
-
-- Added "WeaponRecoilAuto" because I forgot to initially
+# Current Version: 0.4
 
 ## INSTALL INSTRUCTIONS
 
 1. Extract SACoop.tar.gz to a folder
 2. Run gta_sa.exe
+
+Or if you are updating your list, follow the releases in this Github
 
 ## MOD INSTALLATION
 
