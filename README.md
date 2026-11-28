@@ -14,7 +14,8 @@ MODS INSTALLED ARE LISTED IN MODLIST.md
 
 ANY UPDATES TO THE MOD FOLDER ARE IN RELEASES
 
-[![Version](https://shields.io)](https://github.com/junienet/junienet-SA-COOP-mod-list/releases)
+[![Version](https://img.shields.io/github/v/release/junienet/junienet-SA-COOP-mod-list)](https://github.com/junienet/junienet-SA-COOP-mod-list/releases)
+
 
 
 ## INSTALL INSTRUCTIONS
