@@ -10,13 +10,11 @@
 
 ```
 
-MODS INSTALLED ARE LISTED IN MODLIST.md
+Mods installed are listed in **MODLIST.md**
 
-ANY UPDATES TO THE MOD FOLDER ARE IN RELEASES
+Any updates to the mod list are in releases
 
 [![Version](https://img.shields.io/github/v/release/junienet/junienet-SA-COOP-mod-list)](https://github.com/junienet/junienet-SA-COOP-mod-list/releases)
-
-
 
 ## INSTALL INSTRUCTIONS
 
@@ -27,7 +25,7 @@ Or if you are updating your list, follow the releases in this Github
 
 ## MOD INSTALLATION
 
-1. Install CLIENT-SIDE(FX Visuals Audio) mods in modloader (unless stated in their README)
+1. Install CLIENT-SIDE(FX, Visuals, Audio) mods in modloader (unless stated in their README)
 2. Notify if mod changes world terrain/models
 
 ## COOP MOD INFO
