@@ -17,7 +17,7 @@
 - [Loadscreens 2K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)
 - [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)
 - [MOBILE_BLIPS](https://www.gtainside.com/sanandreas/mods/modifications/101106-remastered-hd-blips)
-- No Dual Wield + Hold pistol
+- No Dual Wield pack added
 - [OpenLimitAdjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) updated
 - [P2DFX](https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/tag/gtasa)
 - [PedSkills](https://www.mixmods.com.br/2022/08/pedskills/)
