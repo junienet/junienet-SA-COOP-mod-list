@@ -17,7 +17,7 @@
 - [Loadscreens 2K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)
 - [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)
 - [MOBILE_BLIPS](https://www.gtainside.com/sanandreas/mods/modifications/101106-remastered-hd-blips)
-- [No dual guns on hitman skill](https://libertycity.net/files/gta-san-andreas/227251-no-dual-guns-on-hitman-skill.html) added
+- No Dual Wield + Hold pistol
 - [OpenLimitAdjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) updated
 - [P2DFX](https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX/releases/tag/gtasa)
 - [PedSkills](https://www.mixmods.com.br/2022/08/pedskills/)
