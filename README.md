@@ -10,6 +10,8 @@
 
 ```
 
+https://github.com/junienet/junienet-SA-COOP-mod-list
+
 Mods installed are listed in **MODLIST.md**
 
 Any updates to the mod list are in releases
