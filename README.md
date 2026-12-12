@@ -25,6 +25,10 @@ Any updates to the mod list are in releases
 
 Or if you are updating your list, follow the releases in this Github
 
+## TRANSFER SAVE FILES
+
+Make sure you backed up your `userfiles` if you are updating the folder!!
+
 ## MOD INSTALLATION
 
 1. Install CLIENT-SIDE(FX, Visuals, Audio) mods in modloader (unless stated in their README)
