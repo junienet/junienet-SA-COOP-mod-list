@@ -4,9 +4,12 @@
 
 - [Advanced Aiming Mod](https://www.mixmods.com.br/2022/06/advanced-aiming-mod/)
 - [AimSensibility](https://www.mixmods.com.br/2020/09/aim-sensibility-v2-0-sensibilidade-de-mira-configuravel/)
+- [BulletWorks](https://libertycity.net/files/gta-san-andreas/246194-bulletworks-shooting-enhancements.html)
 - [Carcols Fix](https://www.mixmods.com.br/2021/11/sa-sade-carcols-fix-corrigir-cores-dos-carros/)
 - [Colt45Styles](https://www.nexusmods.com/gtasanandreas/mods/3246)
 - [Damage mark](https://libertycity.net/files/gta-san-andreas/206635-damage-indicator-on-screen.html)
+- [Dynamic Weapon Draw Sounds](https://gtainside.com/en/sanandreas/mods/106669-dynamic-weapon-draw-sound)
+- [EarShotMod](https://github.com/theartemmaps1/EarShotOpenAL/releases) (with [NextGen Weapon Sounds](https://www.nexusmods.com/gtasanandreas/mods/2937))
 - [Extended Gang Wars](https://www.mixmods.com.br/2017/07/extended-gang-wars/)
 - [FreeSwimAxis](https://libertycity.net/files/gta-san-andreas/240206-free-swim-axis.html)
 - [GInput](https://www.mixmods.com.br/2021/01/iii-vc-sa-ginput-melhor-suporte-para-controles/)
@@ -52,7 +55,4 @@
 
 ## _ignore (disabled)
 
-- NDW — custom pack, no source found
-- [No Dual Wield + Hold pistol with two hands](https://www.mixmods.com.br/2017/03/no-dual-wield-segurar-pistola-com-duas-maos/)
-- SanFrame — no source found
-- [SanViveMemoryFix](https://libertycity.net/files/gta-san-andreas/199982-busy-pedestrians-peds-events-project.html)
+- [Spread Fix](https://www.mixmods.com.br/2018/01/spread-fix-corrigir-espalhamento-dos-tiros/)
