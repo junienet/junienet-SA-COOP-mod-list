@@ -2,7 +2,6 @@
 
 ## modloader
 
-- [Advanced Aiming Mod](https://www.mixmods.com.br/2022/06/advanced-aiming-mod/)
 - [AimSensibility](https://www.mixmods.com.br/2020/09/aim-sensibility-v2-0-sensibilidade-de-mira-configuravel/)
 - [BulletWorks](https://libertycity.net/files/gta-san-andreas/246194-bulletworks-shooting-enhancements.html)
 - [Carcols Fix](https://www.mixmods.com.br/2021/11/sa-sade-carcols-fix-corrigir-cores-dos-carros/)
@@ -39,7 +38,9 @@
 - [SleekConfig](https://libertycity.net/files/gta-san-andreas/244634-sleekconfig.html)
 - [SleekHitmarkers](https://libertycity.net/files/gta-san-andreas/230896-sleekhitmarkers.html)
 - [Sprint Everywhere](https://www.mixmods.com.br/2022/02/sa-sprint-everywhere-correr-em-interiores/)
+- [Third Person RPG+](https://libertycity.net/files/gta-san-andreas/243918-third-person-rpg.html)
 - [VehDeform1.3c](https://www.mixmods.com.br/2025/06/sa-vehdeform-amassar-carros/)
+- [Void Ultimate Aim System](https://libertycity.net/files/gta-san-andreas/243919-void-ultimate-aim-system.html)
 - [VoidWeaponWheel_1.5](https://libertycity.net/files/gta-san-andreas/211490-void-weapon-wheel.html)
 - [Weapon Icons TXD](https://www.mixmods.com.br/2022/02/sa-weapon-icons-txd/)
 - [WeaponRecoilAuto](https://www.mixmods.com.br/2020/12/weaponrecoilauto-v2-6-recuo-de-arma-ao-atirar/)
@@ -55,4 +56,5 @@
 
 ## _ignore (disabled)
 
+- [Advanced Aiming Mod](https://www.mixmods.com.br/2022/06/advanced-aiming-mod/)
 - [Spread Fix](https://www.mixmods.com.br/2018/01/spread-fix-corrigir-espalhamento-dos-tiros/)
